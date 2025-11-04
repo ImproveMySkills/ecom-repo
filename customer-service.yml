@@ -1,0 +1,4 @@
+global:
+  parms:
+    param1 : 64
+    param2: 128
