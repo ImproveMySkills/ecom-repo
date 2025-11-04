@@ -1,11 +1,3 @@
-management:
-  endpoints:
-    web:
-      exposure:
-        include: "*"
-
-
-
 global:
   parms:
     param1 : 128
